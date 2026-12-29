@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#3a2460" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Our story, one beautiful moment at a time." />
+    <title>Our Story — From a simple Yes to a lifetime ahead</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body class="is-locked" data-mood="dusk">
+    <a class="skip-link" href="#story">Skip to our story</a>
+
+    <!-- Fixed sunset sky that changes colour with the moment on screen -->
+    <div class="sky" aria-hidden="true">
+      <span class="sky__layer sky__layer--dusk"></span>
+      <span class="sky__layer sky__layer--gold"></span>
+      <span class="sky__layer sky__layer--rose"></span>
+      <span class="sky__layer sky__layer--night"></span>
+    </div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <section class="opening" id="opening" aria-labelledby="opening-title">
+      <div class="flowers flowers--left" data-flowers="left" aria-hidden="true"></div>
+      <div class="flowers flowers--right" data-flowers="right" aria-hidden="true"></div>
+      <svg class="neon-heart neon-heart--one" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 82C12 56 4 36 12 21c8-14 28-14 38 2 10-16 30-16 38-2 8 15 0 35-38 61Z"/></svg>
+      <svg class="neon-heart neon-heart--two" viewBox="0 0 100 90" aria-hidden="true"><path d="M50 82C12 56 4 36 12 21c8-14 28-14 38 2 10-16 30-16 38-2 8 15 0 35-38 61Z"/></svg>
+
+      <svg class="taj" viewBox="0 0 520 300" aria-hidden="true">
+        <g class="taj__far">
+          <path d="M20 250v-70h10v70zM490 250v-70h10v70z"/><path d="M17 180h16l-8-16zM487 180h16l-8-16z"/>
+        </g>
+        <g class="taj__main">
+          <path d="M96 250V128h14v122zM410 250V128h14v122z"/>
+          <path d="M92 128h22l-11-20zM406 128h22l-11-20z"/>
+          <path d="M150 250V150h220v100z"/>
+          <path d="M214 150v-34c0-52 92-52 92 0v34z"/>
+          <path d="M260 78V52"/>
+          <path d="M162 150v-16c0-22 34-22 34 0v16zM324 150v-16c0-22 34-22 34 0v16z"/>
+          <path class="taj__arch" d="M236 250v-52c0-34 48-34 48 0v52zM170 250v-34c0-20 28-20 28 0v34zM322 250v-34c0-20 28-20 28 0v34z"/>
+        </g>
+        <path class="taj__ground" d="M0 250h520"/>
+        <path class="taj__water" d="M40 268h440M90 282h340"/>
+      </svg>
+
+      <div class="opening__grid">
+        <div class="opening__title">
+          <h1 id="opening-title">Our Story</h1>
+          <p class="opening__tagline" id="opening-tagline">From a simple Yes to a lifetime ahead…</p>
+        </div>
+
+        <div class="opening__mascot" aria-hidden="true">
+          <span class="mascot-glow"></span>
+          <img id="opening-mascot" src="./assets/couple-mascot.png" alt="" width="901" height="1574" />
+        </div>
+
+        <div class="ask-card">
+          <span class="ask-card__sprig" data-flowers="sprig" aria-hidden="true"></span>
+          <p class="ask-card__lead" id="opening-lead">Before we begin…</p>
+          <p class="ask-card__question" id="opening-question">Will you relive our beautiful journey with me?</p>
+          <div class="ask-card__actions" role="group" aria-label="Choose your answer">
+            <button class="answer-button answer-button--shy" type="button" data-answer="yes">Yes ♡</button>
+            <button class="answer-button answer-button--bright" type="button" data-answer="definitely">Definitely Yes ♡</button>
+          </div>
+          <p class="ask-card__footnote" id="opening-footnote">There is only one direction this story goes.</p>
+        </div>
+      </div>
+
+      <a class="scroll-cue scroll-cue--opening" href="#chapter-first-yes" aria-label="Scroll to the first moment"><span>Scroll</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <aside class="rail" id="rail" aria-label="Moments in our story">
+      <ol id="rail-list"></ol>
+    </aside>
+
+    <main class="story" id="story" hidden>
+      <div id="chapters"></div>
+
+      <footer class="story-footer" id="story-footer">
+        <div class="story-footer__mascot" aria-hidden="true"><img id="footer-mascot" src="./assets/couple-mascot.png" alt="" loading="lazy" width="901" height="1574" /></div>
+        <div class="story-footer__copy">
+          <p class="story-footer__eyebrow" id="footer-eyebrow">To be continued…</p>
+          <h2 id="footer-title">The best chapters are still ahead</h2>
+          <p id="footer-copy">Our wedding date is yet to be announced. But the most important part of that day is already decided — the person beside me is you.</p>
+          <p class="story-footer__signoff"><span id="footer-signoff">with love</span> ♡</p>
+          <button class="answer-button answer-button--bright" id="replay-button" type="button"><span aria-hidden="true">↺</span> <span id="replay-label">Replay our story</span></button>
+        </div>
+      </footer>
+    </main>
+
+    <noscript><p class="noscript-note">This little story needs JavaScript to open. Please enable JavaScript and refresh the page.</p></noscript>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "our-story-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A personal, scroll-led storybook website for a couple's milestones.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs . 4173",
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "preview": "node scripts/serve.mjs dist 4174"
+  }
+}

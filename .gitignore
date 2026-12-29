@@ -1,0 +1,5 @@
+# Not needed to run the site; kept only on this computer
+.DS_Store
+dist/
+Our_Love_Story_Timeline_Images/
+/*.png
